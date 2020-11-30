@@ -45,24 +45,29 @@ The LA Dodgers are one of my favorite baseball teams and baseball is a sport tha
 - Distributed Processing
 
 ## How It Works
-
-***Image
+***
+![](/Images/daal2.png)
 
 ## How to use DAAL
+***
 
-Set up 1
+![](Images/Set-up1.JPG)
 
-set up 2
+![](Images/set-up2.JPG)
 
 ## Project - Low Order/ Batch Processing
+***
 
-
-
-
+![](Images/code_snippet1.JPG)
+![](Images/code_snippet2.JPG)
+![](Images/output.JPG)
 
 
 ## Project - Regression Analysis
+***
 
-
-
+![](Images/code_snippets3.JPG)
+![](Images/code_snippet4.JPG)
+![](Images/code_snippet5.JPG)
+![](Images/regressionOutput.JPG)
 
