@@ -51,23 +51,16 @@ The LA Dodgers are one of my favorite baseball teams and baseball is a sport tha
 ## How to use DAAL
 ***
 
-![](Set-up1.JPG")
 
-![](set-up2.JPG)
 
 ## Project - Low Order/ Batch Processing
 ***
 
-![](code_snippet1.JPG)
-![](code_snippet2.JPG)
-![](output.JPG)
+
 
 
 ## Project - Regression Analysis
 ***
 
-![](/Images/code_snippets3.JPG)
-![](/Images/code_snippet4.JPG)
-![](/Images/code_snippet5.JPG)
-![](/Images/regressionOutput.JPG)
+
 
